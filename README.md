@@ -2,7 +2,7 @@
 
 My learning portfolio for the VLSI Chapter.
 
-**Name:** Your Name
+**Name:** D P Sujal
 
 ## Goals
 - Learn digital electronics and Verilog
